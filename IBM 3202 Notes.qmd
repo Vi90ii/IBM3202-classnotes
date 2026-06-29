@@ -1,0 +1,40 @@
+---
+title: "Inclass Notes"
+subtitle: "IBM 3202"
+author: "Veronica Pham"
+date: "June 29, 2026"
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: cosmo
+editor: visual
+execute:
+  freeze: auto
+  echo: false
+---
+
+## Class Overview
+
+### Appendix
+
+My web URL:
+
+#### Git in Positron
+
+- Git tracks changes to project files.
+- Commit saves a snapshot of the project.
+- Push uploads commits to GitHub.
+- GitHub Pages publishes the HTML report online.
+- gitignore tells Git which files to ignore.
+
+| Git Step                  | What it does                               |
+|---------------------------|--------------------------------------------|
+| **Initialize Repository** | Starts Git tracking in a folder.           |
+| **Stage**                 | Selects which changed files will be saved. |
+| **Commit**                | Saves a snapshot of the project locally.   |
+| **Push**                  | Uploads commits to GitHub.                 |
+| **Pull**                  | Downloads the latest changes from GitHub.  |
